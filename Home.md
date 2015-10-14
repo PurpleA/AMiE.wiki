@@ -1,1 +1,2 @@
-Welcome to the AMiE wiki!
+Bienvenue sur le wiki AMiE!
+

@@ -1,0 +1,6 @@
+# Difficultés rencontrées et solutions 
+
+
+
+
+# 

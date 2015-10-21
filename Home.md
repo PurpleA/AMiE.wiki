@@ -8,9 +8,12 @@
 
 • Ce site permet au responsable de mieux suivre les étudiants qui ont une formation MIAGE. Le responsable a donc accès à des statistiques sous forme de tableau et de graphe, ce qui lui permet de produire un reporting rapide sur les étudiants.
 
-## 1. Description de l'existant:
+## 1. Description des améliorations apportées:
 
 * L'année précédente nous avons travaillé sur ce projet qui était bien avancé, cependant il nous reste certaines fonctionnalités à implémenter notamment:
-* Un export excel qui va permettre de récupérer les données afin de pouvoir effectuer des traitements dessus.
-* La fonctionnalité mot de passe oublié
-* Des liens pour postuler directement via les offres d'emploi
+     * Un export excel qui va permettre de récupérer les données afin de pouvoir effectuer des traitements dessus.
+     * La fonctionnalité mot de passe oublié
+     * Des liens pour postuler directement via les offres d'emploi du site
+     * Un changement du design 
+     * La suppression automatique des annonces ayant plus d'un an d'ancienneté
+

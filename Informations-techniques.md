@@ -10,5 +10,3 @@ Dans l’objectif de faire un design responsive, le framework CSS A AJOUTER est 
 ## Avantages
 
 ## Contraintes
-
-# Guide d'utilisation

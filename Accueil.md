@@ -11,9 +11,8 @@
 ## 1. Description des améliorations apportées:
 
 * L'année précédente nous avons travaillé sur ce projet qui était bien avancé, cependant il nous reste certaines fonctionnalités à implémenter notamment:
-     * Un export excel qui va permettre de récupérer les données afin de pouvoir effectuer des traitements dessus.
-     * La fonctionnalité mot de passe oublié
-     * Des liens pour postuler directement via les offres d'emploi du site
+     * Un export excel qui va permettre de récupérer les données afin de pouvoir effectuer des traitements dessus
+     * Des liens pour postuler directement par mail aux offres d'emploi du site
      * Un changement du design 
-     * La suppression automatique des annonces ayant plus d'un an d'ancienneté
+     * La suppression automatique des offres d'emploi ayant plus d'un an d'ancienneté.
 

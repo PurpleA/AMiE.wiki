@@ -29,3 +29,8 @@ CAPTURE A INSERER
 Page de recherche:
 
 La page de recherche permet de visualiser dans un tableau toutes les données des Miagistes ayant rempli au préalable le formulaire. À droite du tableau se situent les commandes : Afficher, Éditer et Supprimer. Sur cette page, on peut également effectuer une recherche avancée en remplissant les champs prévus à cet effet.
+On peut également exporter le tableau au format Excel.
+CAPTURE A INSERER
+
+
+

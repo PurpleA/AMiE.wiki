@@ -23,3 +23,9 @@ Page du formulaire de fin d’études à remplir en fin de M2
 
 Cette page permet au M2 de remplir leurs informations dans les champs suite à leur soutenance. Les données inscrites sont ainsi enregistrées en base. Le formulaire est libre d’accès, c’est-à-dire qu’il est accessible sans connexion.
 CAPTURE A INSERER
+
+**Fonctionnalité qui permet de rechercher et de visualiser des miagistes**
+
+Page de recherche:
+
+La page de recherche permet de visualiser dans un tableau toutes les données des Miagistes ayant rempli au préalable le formulaire. À droite du tableau se situent les commandes : Afficher, Éditer et Supprimer. Sur cette page, on peut également effectuer une recherche avancée en remplissant les champs prévus à cet effet.

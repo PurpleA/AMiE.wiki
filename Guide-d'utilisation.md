@@ -14,3 +14,9 @@ INSERER UNE CAPTURE
 Ensuite l’utilisateur peut visualiser toutes les informations le concernant sur sa page de profil
 INSERER UNE CAPTURE
 
+Fonctionnalité qui permet d’inscrire des Miagistes dans la base de données grâce au formulaire de fin d’étude 
+
+Page du formulaire de fin d’études à remplir en fin de M2
+
+Cette page permet au M2 de remplir leurs informations dans les champs suite à leur soutenance. Les données inscrites sont ainsi enregistrées en base. Le formulaire est libre d’accès, c’est-à-dire qu’il est accessible sans connexion.
+CAPTURE A INSERER

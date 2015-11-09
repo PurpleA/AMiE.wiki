@@ -28,9 +28,21 @@ CAPTURE A INSERER
 
 Page de recherche:
 
-La page de recherche permet de visualiser dans un tableau toutes les données des Miagistes ayant rempli au préalable le formulaire. À droite du tableau se situent les commandes : Afficher, Éditer et Supprimer. Sur cette page, on peut également effectuer une recherche avancée en remplissant les champs prévus à cet effet.
-On peut également exporter le tableau au format Excel.
+La page de recherche permet de visualiser dans un tableau toutes les données des Miagistes ayant rempli au préalable le formulaire. À droite du tableau se situent les commandes : Afficher, Modifier et Supprimer. Sur cette page, on peut également effectuer une recherche avancée en remplissant les champs prévus à cet effet.
+On peut également exporter le tableau au format Excel grace au bouton Exporter.
 CAPTURE A INSERER
 
+Page de graphiques:
 
+La page de graphiques permet de visualiser des reportings sous forme de graphique.
+Quatre graphiques sont disponible pour les miagistes.
+
+**Fonctionnalités qui permet de visualiser et de rechercher les entreprises **
+
+De la meme facon que pour les miagistes la page de recherche permet de visualiser les donnees concernant les entreprises. On peut egalement effectuer des recherches avancés.
+Enfin le bouton Exporter permet de recuperer le tableau sous format Excel. 
+
+La page graphiques permet de créer des reportings concernant les entreprises qui proposent des offres d'emploi, dans quel secteur d'activité.
+
+INSERER CAPTURE
 

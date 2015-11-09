@@ -46,14 +46,23 @@ La page graphiques permet de créer des reportings concernant les entreprises qu
 
 INSERER CAPTURE
 
-**Fonctionnalités qui permet de gerer les offres d'emploi**
+**Fonctionnalités qui permet de gerer les offres d'emplois**
 
-La page toutes les offres permet de visualiser les offres d'emplois.
+La page "toutes les offres" permet de visualiser les offres d'emplois.
 Lorsque l'on est sur la description d'une offre on peut postuler directement par mail via le bouton "Postuler à cette offre par mail"
 
 INSERER CAPTURE
 
 La page ajouter une offre permet de renseigner les details de l'offre d'emploi que l'on veut poster sur le site.
 On peut y joindre un document comme une fiche de poste ou autre.
+
+INSERER CAPTURE
+
+**Fonctionnalités qui permet de gerer les actualités**
+
+La page "toutes les annonces" réfernces toutes les actualités poster de la plus recente à la plus ancienne.
+On peut activer ou desactiver une actualité.
+
+La page "ajouter une actualité" permet de créer une actualité avec la possibilité d'ajouter une image pour illustrer l'actualité.
 
 INSERER CAPTURE

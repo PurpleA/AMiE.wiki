@@ -37,7 +37,7 @@ Page de graphiques:
 La page de graphiques permet de visualiser des reportings sous forme de graphique.
 Quatre graphiques sont disponible pour les miagistes.
 
-**Fonctionnalités qui permet de visualiser et de rechercher les entreprises **
+**Fonctionnalités qui permet de visualiser et de rechercher les entreprises**
 
 De la meme facon que pour les miagistes la page de recherche permet de visualiser les donnees concernant les entreprises. On peut egalement effectuer des recherches avancés.
 Enfin le bouton Exporter permet de recuperer le tableau sous format Excel. 
@@ -46,3 +46,14 @@ La page graphiques permet de créer des reportings concernant les entreprises qu
 
 INSERER CAPTURE
 
+**Fonctionnalités qui permet de gerer les offres d'emploi**
+
+La page toutes les offres permet de visualiser les offres d'emplois.
+Lorsque l'on est sur la description d'une offre on peut postuler directement par mail via le bouton "Postuler à cette offre par mail"
+
+INSERER CAPTURE
+
+La page ajouter une offre permet de renseigner les details de l'offre d'emploi que l'on veut poster sur le site.
+On peut y joindre un document comme une fiche de poste ou autre.
+
+INSERER CAPTURE

@@ -39,10 +39,10 @@ Quatre graphiques sont disponible pour les miagistes.
 
 **Fonctionnalités qui permet de visualiser et de rechercher les entreprises**
 
-De la meme facon que pour les miagistes la page de recherche permet de visualiser les donnees concernant les entreprises. On peut egalement effectuer des recherches avancés.
-Enfin le bouton Exporter permet de recuperer le tableau sous format Excel. 
+De la meme facon que pour les miagistes la page de recherche permet de visualiser les donnees concernant les entreprises dans un tableau. On peut egalement effectuer des recherches avancés.
+Enfin le bouton Exporter permet de recuperer le tableau d'entreprise sous format Excel. 
 
-La page graphiques permet de créer des reportings concernant les entreprises qui proposent des offres d'emploi, dans quel secteur d'activité.
+La page "graphiques" permet de créer des reportings concernant les entreprises qui proposent des offres d'emploi sur le site, ainsi que dans quel secteur d'activité.
 
 INSERER CAPTURE
 
@@ -53,15 +53,15 @@ Lorsque l'on est sur la description d'une offre on peut postuler directement par
 
 INSERER CAPTURE
 
-La page ajouter une offre permet de renseigner les details de l'offre d'emploi que l'on veut poster sur le site.
+La page "ajouter une offre" permet de renseigner les details de l'offre d'emploi que l'on veut poster sur le site.
 On peut y joindre un document comme une fiche de poste ou autre.
 
 INSERER CAPTURE
 
 **Fonctionnalités qui permet de gerer les actualités**
 
-La page "toutes les annonces" réfernces toutes les actualités poster de la plus recente à la plus ancienne.
-On peut activer ou desactiver une actualité.
+La page "toutes les annonces" réferences toutes les actualités poster de la plus recente à la plus ancienne.
+On peut ainsi activer ou desactiver une actualité lorsque l'on est responsable.
 
 La page "ajouter une actualité" permet de créer une actualité avec la possibilité d'ajouter une image pour illustrer l'actualité.
 

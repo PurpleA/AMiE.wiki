@@ -71,34 +71,34 @@ INSERER CAPTURE
 
 Les droits d’accès pour chaque utilisateur sont les suivants :
 
-* Un utilisateur anonyme peut accéder :
+1. Un utilisateur anonyme peut accéder :
 
-* * À la page d’accueil,
-Au formulaire de fin d’études,
-À la consultation des offres d’emploi,
-À la consultation des actualités,
-À la page d’inscription.
+* À la page d’accueil,
+* Au formulaire de fin d’études,
+* À la consultation des offres d’emploi,
+* À la consultation des actualités,
+* À la page d’inscription.
 
-* Un utilisateur Étudiant inscrit peut accéder:
+2. Un utilisateur Étudiant inscrit peut accéder:
 
-À toutes les fonctionnalités d’un utilisateur anonyme,
-À l’Edition/Affichage de son compte,
-À la messagerie pour communiquer avec les autres inscrits (entreprise ou étudiant).
+* À toutes les fonctionnalités d’un utilisateur anonyme,
+* À l’Edition/Affichage de son compte,
+* À la messagerie pour communiquer avec les autres inscrits (entreprise ou étudiant).
 
-* Un utilisateur Entreprise peut accéder :
+3. Un utilisateur Entreprise peut accéder :
 
-À toutes les fonctionnalités d’un utilisateur anonyme,
-À l’Edition/Affichage de son compte,
-À la messagerie pour communiquer avec les autres inscrits (entreprise ou étudiant),
-À l'ajout d'une offre d’emploi.
+* À toutes les fonctionnalités d’un utilisateur anonyme,
+* À l’Edition/Affichage de son compte,
+* À la messagerie pour communiquer avec les autres inscrits (entreprise ou étudiant),
+* À l'ajout d'une offre d’emploi.
 
-* Un utilisateur Responsable/Administrateur peut:
+4. Un utilisateur Responsable/Administrateur peut:
 
-Accéder à toutes les fonctionnalités d’un utilisateur anonyme, d’un utilisateur étudiant, d’un utilisateur entreprise,
-Ajouter/Editer/Supprimer une actualité,
-Ajouter/Editer/Supprimer une offre,
-Éditer/Supprimer un formulaire,
-Exporter sous format Excel les tableaux étudiants et entreprises,
-Afficher des graphiques pour consulter les statistiques et les exporter.
+* Accéder à toutes les fonctionnalités d’un utilisateur anonyme, d’un utilisateur étudiant, d’un utilisateur entreprise,
+* Ajouter/Editer/Supprimer une actualité,
+* Ajouter/Editer/Supprimer une offre,
+* Éditer/Supprimer un formulaire,
+* Exporter sous format Excel les tableaux étudiants et entreprises,
+* Afficher des graphiques pour consulter les statistiques et les exporter.
 
 

@@ -67,13 +67,13 @@ La page "ajouter une actualité" permet de créer une actualité avec la possibi
 
 INSERER CAPTURE
 
-**## Habilitations et droits d'accès**
+## Habilitations et droits d'accès
 
 Les droits d’accès pour chaque utilisateur sont les suivants :
 
 * Un utilisateur anonyme peut accéder :
 
-À la page d’accueil,
+* * À la page d’accueil,
 Au formulaire de fin d’études,
 À la consultation des offres d’emploi,
 À la consultation des actualités,

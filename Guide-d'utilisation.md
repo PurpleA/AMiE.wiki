@@ -58,7 +58,7 @@ INSERER CAPTURE
  
 ## Habilitations et droits d'accès
 
-1. Utilisateur "anonyme"
+### Utilisateur "anonyme"
 
 * Accès à la page d'accueil
 * Accès aux actualités
@@ -66,20 +66,20 @@ INSERER CAPTURE
 * Accès au formulaire de fin d'études
 * Accès à la création de compte
 
-2. Utilisateur "étudiant"
+### Utilisateur "étudiant"
 
 * Accès d'un utilisateur anonyme +
 * Accès à l'affichage/édition de son compte
 * Accès à la messagerie interne
 
-3. Utilisateur "entreprise"
+### Utilisateur "entreprise"
 
 * Accès d'un utilisateur anonyme +
 * Accès à l'affichage/édition de son compte
 * Accès à la messagerie interne
 * Accès à la gestion de ses offres d'emploi (ajout/édition)
 
-4. Utilisateur "responsable/administrateur"
+### Utilisateur "responsable/administrateur"
 
 * Accès de base + accès utilisateur (étudiant/entreprise)
 * Accès à la gestion des actualités (ajout/édition/suppression)

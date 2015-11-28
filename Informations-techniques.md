@@ -12,7 +12,7 @@
 * HTML / CSS / JS
 
 ## Base de données
-* PHPMyAdmin
+* PHPMyAdmin : Utilisation du SQL pour les requêtes
 
 ## Editeur de texte
 * Notepad++ : Simple d'utilisation et prenant en compte l'indentation et la coloration syntaxique.

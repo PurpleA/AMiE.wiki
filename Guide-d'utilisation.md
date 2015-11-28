@@ -1,14 +1,14 @@
 # Guide d'utilisation d'AMiE
 
-L'utilisation d'AMiE est particulièrement simple, puisqu'il s'agit d'un site web. Cependant voici les principales fonctionnalités rendus possibles grâce à AMiE. Les fonctionnalités sont différentes que l’on soit un anonyme, un responsable, un miagiste ou une entreprise. Nous allons vous présenter les fonctionnalités du point de vue du responsable car il a accès à toutes les fonctionnalités d’AMiE.
+L'utilisation d'AMiE est particulièrement simple, puisqu'il s'agit d'un site web. Cependant voici les principales fonctionnalités rendus possibles grâce à AMiE. Bien sûr, suivant le type d'utilisateur (anonyme, étudiant, entreprise ou responsable), l'accès au site est différent. 
 
-**Les fonctionnalités pour un utilisateur anonyme non inscrit sur le site :**
+## Fonctionnalités pour un utilisateur anonyme
 
-Les utilisateurs non-inscrits ont la possibilité de consulter les dernières actualités et les dernières offres d’emplois postés sur la page d’accueil. 
-INSERER UNE CAPTURE
+* Accès à la page d'accueil
+* Accès aux actualités
+* Accès aux offres d'emploi
+* Accès au formulaire de fin d'études
 
-
- 
 **Les fonctionnalités pour un utilisateur inscrit sur le site :**
 Dans un premier temps l’utilisateur déjà inscrit se connecte via la page de connexion. Cela lui permet de s’identifier et d’accéder aux différentes fonctionnalités du site. 
 INSERER UNE CAPTURE

@@ -1,6 +1,6 @@
 # Bienvenue sur le wiki AMiE !
 
-##  Présentation du projet
+##  Résumé
 
 Le site web AMiE permet de suivre les anciens Miagistes de l'université d'Évry. Le but de ce suivi est de savoir si l'étudiant a trouvé un emploi après l'obtention de son diplôme ou s’il est en recherche d’emploi. Le but est également de garder un lien avec l’étudiant, ainsi celui-ci une fois en place dans l’entreprise pourra faire bénéficier les autres étudiants de l’université des offres potentiels dans son entreprise.
 

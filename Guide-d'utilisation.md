@@ -2,7 +2,7 @@
 
 L'utilisation d'AMiE est particulièrement simple, puisqu'il s'agit d'un site web. Cependant voici les principales fonctionnalités rendues possibles grâce à AMiE. Bien sûr, suivant le type d'utilisateur (anonyme, étudiant, entreprise ou responsable), l'accès au site est différent. 
 
-## Fonctionnalités pour un utilisateur anonyme
+## Fonctionnalités de base
 
 * Accès à la page d'accueil : Présente les dernières actualités, les dernières offres, et les entreprises partenaires
 * Accès aux actualités : Visualiser toutes les actualités et l'afficher si besoin
@@ -17,9 +17,6 @@ L'utilisation d'AMiE est particulièrement simple, puisqu'il s'agit d'un site we
 * Graphiques des entreprises
 * Ajout d'une offre d'emploi
 * Ajout d'une actualité
-
-
-
 
 
 **Les fonctionnalités pour un utilisateur inscrit sur le site :**
@@ -61,33 +58,33 @@ INSERER CAPTURE
  
 ## Habilitations et droits d'accès
 
-**Les droits d’accès pour chaque utilisateur sont les suivants :**
-1.	Un utilisateur anonyme peut accéder :
+1. Utilisateur "anonyme"
 
-•	À la page d’accueil,
-•	Au formulaire de fin d’études,
-•	À la consultation des offres d’emploi,
-•	À la consultation des actualités,
-•	À la page d’inscription.
+* Accès à la page d'accueil
+* Accès aux actualités
+* Accès aux offres d'emploi
+* Accès au formulaire de fin d'études
+* Accès à la création de compte
 
-2.	Un utilisateur Étudiant inscrit peut accéder :
+2. Utilisateur "étudiant"
 
-•	À toutes les fonctionnalités d’un utilisateur anonyme,
-•	À l’Edition/Affichage de son compte,
-•	À la messagerie pour communiquer avec les autres inscrits (entreprise ou étudiant).
+* Accès d'un utilisateur anonyme +
+* Accès à l'affichage/édition de son compte
+* Accès à la messagerie interne
 
-3.	Un utilisateur Entreprise peut accéder :
+3. Utilisateur "entreprise"
 
-•	À toutes les fonctionnalités d’un utilisateur anonyme,
-•	À l’Edition/Affichage de son compte,
-•	À la messagerie pour communiquer avec les autres inscrits (entreprise ou étudiant),
-•	À l'ajout d'une offre d’emploi.
+* Accès d'un utilisateur anonyme +
+* Accès à l'affichage/édition de son compte
+* Accès à la messagerie interne
+* Accès à la gestion de ses offres d'emploi (ajout/édition)
 
-4.	Un utilisateur Responsable/Administrateur peut:
+4. Utilisateur "responsable/administrateur"
 
-•	Accéder à toutes les fonctionnalités d’un utilisateur anonyme, d’un utilisateur étudiant, d’un utilisateur entreprise,
-•	Ajouter/Éditer/Supprimer une actualité,
-•	Ajouter/Éditer/Supprimer une offre,
-•	Éditer/Supprimer un formulaire,
-•	Exporter sous format Excel les tableaux étudiants et entreprises,
-•	Afficher des graphiques pour consulter les statistiques et les exporter.
+* Accès de base + accès utilisateur (étudiant/entreprise)
+* Accès à la gestion des actualités (ajout/édition/suppression)
+* Accès à la gestion des offres d'emploi (ajout/édition/suppression)
+* Accès à la gestion des formulaires de fin d'études (édition/suppression/export/graphiques)
+* Accès à la gestion des entreprises (export/graphiques)
+* Accès au panneau d'administration (gestion des utilisateurs, des offres d'emploi, gestion des entreprises partenaires)
+

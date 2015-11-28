@@ -6,7 +6,7 @@
 
 • Le site permet également aux entreprises de poster des offres d’emplois sur le site, ainsi les étudiants en cours d’étude peuvent postuler pour des stages de fin d’année ou pour des emploi lorsque les étudiants sont en fin de cursus. 
 
-• Ce site permet au responsable de mieux suivre les étudiants qui ont une formation MIAGE. Le responsable a donc accès à des statistiques sous forme de tableau et de graphe, ce qui lui permet de produire un reporting rapide sur les étudiants.
+• Ce site permet au responsable de mieux suivre les étudiants qui ont une formation MIAGE. Le responsable a donc accès à des statistiques sous forme de tableau et de graphe, ce qui lui permet de produire un reporting rapide sur les étudiants ayant fini leur master.
 
 ## 1. Description des améliorations apportées:
 

@@ -1,4 +1,4 @@
-# Guide d'utilisation d'AMiE
+# Présentation d'AMiE
 
 L'utilisation d'AMiE est particulièrement simple, puisqu'il s'agit d'un site web. Cependant voici les principales fonctionnalités rendues possibles grâce à AMiE. Bien sûr, suivant le type d'utilisateur (anonyme, étudiant, entreprise ou responsable), l'accès au site est différent. 
 

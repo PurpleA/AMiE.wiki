@@ -4,25 +4,30 @@ L'utilisation d'AMiE est particulièrement simple, puisqu'il s'agit d'un site we
 
 ## Fonctionnalités pour un utilisateur anonyme
 
-* Accès à la page d'accueil
-* Accès aux actualités
-* Accès aux offres d'emploi
-* Accès au formulaire de fin d'études
+* Accès à la page d'accueil : Présente les dernières actualités, les dernières offres, et les entreprises partenaires
+* Accès aux actualités : Visualiser toutes les actualités et l'afficher si besoin
+* Accès aux offres d'emploi : Rechercher une offre d'emploi et l'afficher si besoin
+* Accès au formulaire de fin d'études : Formulaire rempli par tous les M2 lors de leur passage en soutenance
+
+## Fonctionnalités avancées
+
+* Tous les miagistes
+* Graphiques des miagistes
+* Toutes les entreprises (inscrites)
+* Graphiques des entreprises
+* Ajout d'une offre d'emploi
+* Ajout d'une actualité
+
+
+
+
 
 **Les fonctionnalités pour un utilisateur inscrit sur le site :**
-Dans un premier temps l’utilisateur déjà inscrit se connecte via la page de connexion. Cela lui permet de s’identifier et d’accéder aux différentes fonctionnalités du site. 
-INSERER UNE CAPTURE
+
  
 Ensuite l’utilisateur peut visualiser toutes les informations le concernant sur sa page de profil 
 INSERER UNE CAPTURE
  
-**Fonctionnalité qui permet d’inscrire des Miagistes dans la base de données grâce au formulaire de fin d’étude:**
-Page du formulaire de fin d’études à remplir en fin de M2:
-CAPTURE A INSERER
-
-Cette page permet au M2 de remplir leurs informations dans les champs suite à leur soutenance. Les données inscrites sont ainsi enregistrées en base. Le formulaire est libre d’accès, c’est-à-dire qu’il est accessible sans connexion. 
-
-CAPTURE A INSERER
  
 **Fonctionnalité qui permet de rechercher et de visualiser des miagistes:**
 

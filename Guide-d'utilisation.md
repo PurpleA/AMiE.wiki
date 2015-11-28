@@ -4,6 +4,8 @@ L'utilisation d'AMiE est particulièrement simple, puisqu'il s'agit d'un site we
 
 ## Fonctionnalités de base
 
+![Accueil AMiE](http://img15.hostingpics.net/pics/792148Accueil.png)
+
 * Accès à la page d'accueil : Présente les dernières actualités, les dernières offres, et les entreprises partenaires
 * Accès aux actualités : Visualiser toutes les actualités et l'afficher si besoin
 * Accès aux offres d'emploi : Rechercher une offre d'emploi et l'afficher si besoin

@@ -8,7 +8,7 @@ Le site permet également aux entreprises de poster des offres d’emplois sur l
 
 Le ou les responsables vont pouvoir mieux suivre les étudiants qui ont eu une formation MIAGE grâce aux formulaires de fin d'études sauvegardés disponibles ensuite sous forme de tableau et de graphes exportables, permettant ainsi de suivre les anciens Miagistes d'année en année.
 
-## Description des améliorations apportées
+## Améliorations apportées
 
 * Export Excel permettant de récupérer les données afin de pouvoir effectuer des traitements dessus
 * Postuler directement par mail aux offres d'emploi du site

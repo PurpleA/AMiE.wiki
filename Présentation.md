@@ -10,11 +10,11 @@ L'utilisation d'AMiE est particulièrement simple, puisqu'il s'agit d'un site we
 
 * Accès aux actualités : Visualiser toutes les actualités et l'afficher si besoin
 
-![Actualités](http://img15.hostingpics.net/pics/114580actualites.png)
+![Actualités](http://img11.hostingpics.net/pics/634330actualites.png)
 
 * Accès aux offres d'emploi : Rechercher une offre d'emploi et l'afficher si besoin
 
-![Offres d'emploi](http://img15.hostingpics.net/pics/965401offres.png)
+![Offres d'emploi](http://img11.hostingpics.net/pics/522672offres.png)
 
 * Accès au formulaire de fin d'études : Formulaire rempli par tous les M2 lors de leur passage en soutenance
 

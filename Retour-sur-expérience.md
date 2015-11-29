@@ -1,13 +1,15 @@
 # Difficultés rencontrées et solutions 
 
-**Difficultés liées au changement de design:**
+## Changement du design
 
-* Le design que nous utilisions jusqu'à present, était payant et ne permettait pas certaines fonctionnalités. En effet le tableau que nous utilisons dans le nouveau design permet de trier les colonnes du tableau.
-* Ce nouveau design est également responsive, donc utilisable sur différents supports.
+Le design installé l'an passé était un design payant, il a donc dû être modifié afin d'utiliser un design Bootstrap en libre d'accès. 
+
+Le design installé est donc SB Admin - 2 disponible [ici](http://startbootstrap.com/template-overviews/sb-admin-2/)
    
-**Difficultés liées à l'obligation d'utiliser GitHub:**
+## Gestion du temps
 
-* Il a fallu se remettre à jour sur les procédés à suivre pour créer les branches, faire les pull, les push et les commits. 
-Au final, nous nous sommes habitué à l'utilisation de l'outil, nous avons alimenté régulièrement notre site Git tant au niveau des commits que du wiki associé. 
+Le projet R&D a débuté au mois d'octobre, il y avait donc deux mois seulement pour apporter des améliorations à la première version du projet.
 
+## Envoi de mail
 
+La configuration des mails est mise en place, seulement la fonctionnalité n'est pas mise en place, par manque de temps notamment.
